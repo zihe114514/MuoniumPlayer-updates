@@ -3,101 +3,101 @@
   "_comment": "MuoniumPlayer 清单：更新 + 公告二合一。客户端每 30 分钟最多拉一次；latest 高于本地版本时在主菜单弹一次更新提示，announcements 里有未读条目时在主菜单弹一次公告窗（关掉即整批记为已读）。",
   "channels": {
     "1.20.1-fabric": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
-      "latest": "2.6.1",
+      "latest": "2.7.0",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.6.1：新增波点音乐，补齐 QQ 音乐推荐、私人 FM、电台与歌单操作；完善 Apple Music、YouTube Music、Spotify 的账号、推荐、歌单和播放链路，Spotify 支持歌单写回；网易云增加已购专辑与音乐云盘；新增响度均衡、自然快混与场景声学射线声场，并修复切歌缓存、音频线程、音乐胶囊、世界歌词和旧版公告滚轮问题。",
+      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
       "fallback": "2.5.0"
     }
   },
@@ -109,11 +109,13 @@
   },
   "announcements": [
     {
-      "id": "2026-11-23-261-update-paused",
-      "date": "2026-11-23",
-      "kind": "warning",
-      "title": "2.6.1 更新提醒：已取消强制更新，请暂缓升级",
-      "body": "2.6.1 目前发现问题，现已取消强制更新。\n尚未升级的玩家请暂缓更新，继续使用当前可用版本；已经升级的玩家如遇异常，请暂时使用此前可用的版本。\n后续处理情况会通过公告另行说明。"
+      "id": "2026-11-29-270-release",
+      "date": "2026-11-29",
+      "kind": "feature",
+      "title": "2.7.0：全新界面 Muonium Next，设置内置，音质与音源一起升级",
+      "body": "2.7.0 来了。\n【全新界面】默认进入新界面 Muonium Next，主页、搜索、歌单、收藏、播放历史都是新样子；用不惯可以在设置里切回经典。\n【设置】设置直接做进了播放器，不用再装单独的设置 MOD，支持拼音搜索，HUD 编辑器想摆哪拖哪，还能备份和重置。\n【音源】酷狗概念版会员能正常听会员音质，非会员也有免费试听；内置「野草」「野花」两个自定义音源，第一次启动自动准备好。\n【听感】不用再装 FFmpeg 了；拔耳机、切默认设备后不会没声音；音质更好，Hi-Res 和普通音质的歌都能正常发挥。\n【修复】QQ 音乐搜不到歌、网易云歌手主页和专辑打不开、部分 FLAC 播到一半残缺、混响和电子管音色不对，都修好了。\n本版本覆盖 7 个 Minecraft 版本、14 个 Fabric / Forge / NeoForge 构建。",
+      "link": "https://melodifymc.cc.cd/changelog.html",
+      "linkText": "看更新日志"
     },
     {
       "id": "2026-11-22-261-release",
@@ -354,7 +356,7 @@
       "body": "更新检查开关已移除：检查仅发匿名 GET，不带用户标识，也不会自动下载或替换 jar；关闭它会导致收不到新版本与安全提醒。\n每个版本可「先不更新」3 次，用尽后提示窗只留「前往下载」。连续 3 次启动连不上服务器才会提示，届时提供「重试检查」。"
     }
   ],
-  "contentRevision": 5,
+  "contentRevision": 6,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
