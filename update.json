@@ -3,101 +3,101 @@
   "_comment": "MuoniumPlayer 清单：更新 + 公告二合一。客户端每 30 分钟最多拉一次；latest 高于本地版本时在主菜单弹一次更新提示，announcements 里有未读条目时在主菜单弹一次公告窗（关掉即整批记为已读）。",
   "channels": {
     "1.20.1-fabric": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
-      "latest": "2.7.0",
+      "latest": "2.7.1",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.0：全新界面 Muonium Next 成为默认，设置内置进播放器；酷狗补齐概念版会员与免费试听，自定义音源开箱即用；解码不再依赖 FFmpeg，拔耳机切设备不再没声音；修复 QQ 音乐搜不到歌、网易云歌手主页与专辑打不开等问题。",
+      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
       "fallback": "2.5.0"
     }
   },
@@ -108,6 +108,15 @@
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
   "announcements": [
+    {
+      "id": "2026-11-30-271-release",
+      "date": "2026-11-30",
+      "kind": "feature",
+      "title": "2.7.1：播放器内不再叠显灵动岛，酷狗播放与世界歌词更稳",
+      "body": "2.7.1 已发布。\n【灵动岛】打开播放器时不再显示音乐胶囊、下载进度和完成提示；回到游戏界面后继续显示。\n【酷狗】主线路失败时自动尝试备用线路或标准音质，减少没声音和播放失败，提示也更清楚。\n【世界歌词】修复部分版本的显示异常、特效回退和卡顿，七个版本表现保持一致。\n【安装】不再需要额外安装 Kotlin 前置。\n本版本覆盖 7 个 Minecraft 版本、14 个 Fabric / Forge / NeoForge 构建。",
+      "link": "https://melodifymc.cc.cd/changelog.html",
+      "linkText": "看更新日志"
+    },
     {
       "id": "2026-11-29-270-release",
       "date": "2026-11-29",
@@ -356,7 +365,7 @@
       "body": "更新检查开关已移除：检查仅发匿名 GET，不带用户标识，也不会自动下载或替换 jar；关闭它会导致收不到新版本与安全提醒。\n每个版本可「先不更新」3 次，用尽后提示窗只留「前往下载」。连续 3 次启动连不上服务器才会提示，届时提供「重试检查」。"
     }
   ],
-  "contentRevision": 6,
+  "contentRevision": 7,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
