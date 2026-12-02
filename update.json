@@ -109,6 +109,15 @@
   },
   "announcements": [
     {
+      "id": "2026-12-02-forced-update-transition",
+      "date": "2026-12-02",
+      "kind": "warning",
+      "title": "强制更新通知：12 月 9 日起，2.7.x 以下版本将强制更新",
+      "body": "自 12 月 2 日起，设置为期 7 天的过渡期。\n过渡期结束后（12 月 9 日起），仍未更新至 2.7.x 版本的用户将被推送强制更新。\n请各位用户尽快完成升级，以免影响正常使用。\n更新方法：前往官网下载页获取 2.7.1 或更新版本，覆盖安装即可。",
+      "link": "https://melodifymc.cc.cd/download",
+      "linkText": "前往下载"
+    },
+    {
       "id": "2026-11-30-271-release",
       "date": "2026-11-30",
       "kind": "feature",
@@ -356,16 +365,9 @@
       "kind": "feature",
       "title": "lx 自定义源：沙箱、预算与三个扩展动作",
       "body": "自定义源脚本现在运行在沙箱中，超时与并发均有上限，卡死的源不会再阻塞整个取流。\n同时按 lx-music-desktop 契约开放了歌词 / 封面 / 搜索三个扩展动作。"
-    },
-    {
-      "id": "2026-09-18-update-check-cannot-be-disabled",
-      "date": "2026-09-18",
-      "kind": "warning",
-      "title": "更新检查不再有「不再检查更新」",
-      "body": "更新检查开关已移除：检查仅发匿名 GET，不带用户标识，也不会自动下载或替换 jar；关闭它会导致收不到新版本与安全提醒。\n每个版本可「先不更新」3 次，用尽后提示窗只留「前往下载」。连续 3 次启动连不上服务器才会提示，届时提供「重试检查」。"
     }
   ],
-  "contentRevision": 7,
+  "contentRevision": 8,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
