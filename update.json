@@ -3,101 +3,101 @@
   "_comment": "MuoniumPlayer 清单：更新 + 公告二合一。客户端每 30 分钟最多拉一次；latest 高于本地版本时在主菜单弹一次更新提示，announcements 里有未读条目时在主菜单弹一次公告窗（关掉即整批记为已读）。",
   "channels": {
     "1.20.1-fabric": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
-      "latest": "2.7.1",
+      "latest": "2.7.2",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.1：播放器打开时不再叠显灵动岛；酷狗主线路失败时自动尝试备用线路或标准音质；世界歌词在七个版本上的显示更稳定；安装不再需要 Kotlin 前置。",
+      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
       "fallback": "2.5.0"
     }
   },
@@ -108,6 +108,15 @@
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
   "announcements": [
+    {
+      "id": "2026-12-03-272-release",
+      "date": "2026-12-03",
+      "kind": "feature",
+      "title": "2.7.2：全屏歌词点按跳转、3D 歌词随机距离、QQ 无损修复",
+      "body": "2.7.2 已发布。\n【全屏歌词】苹果与逐行滚动两种样式都支持点歌词跳转；未唱行按播放顺序渐进失焦；模糊封面背景加入播放律动（社区贡献者 dishanhai，PR #39）。\n【3D 世界歌词】新增随机距离区间与「单次最大步长」；支持中心/四角/随机出现位置；角档与随机档改按真实投影 FOV 计算，光影和宽视野下不再飞出画面。\n【修复】1.20.1/1.21.1 运镜黑边与转场恢复显示；顶栏设置菜单在特定缩放下点不动；封面取色缺失或沿用上一首；QQ 无损取流被拒与 FLAC 尾部标签解码失败；与 WaterMedia 同装时的启动失败。\n本版本覆盖 7 个 Minecraft 版本、14 个 Fabric / Forge / NeoForge 构建，也是 12 月 9 日强制更新的目标版本。",
+      "link": "https://melodifymc.cc.cd/changelog.html",
+      "linkText": "看更新日志"
+    },
     {
       "id": "2026-12-02-forced-update-transition",
       "date": "2026-12-02",
@@ -358,16 +367,9 @@
       "kind": "info",
       "title": "酷狗「概念版」是一条真正的身份，不是一句注释",
       "body": "新增账号对话框可选「酷狗音乐 / 酷狗概念版」，切换后自动重取凭证。概念版有独立的 appid 与签名，老凭证仍按标准版处理。\n音质菜单按探测结果显示，不会用低档冒充高档。另有 /v6 取流兜底（默认关闭，账号页可开启）。"
-    },
-    {
-      "id": "2026-09-19-lx-custom-source-sandbox",
-      "date": "2026-09-19",
-      "kind": "feature",
-      "title": "lx 自定义源：沙箱、预算与三个扩展动作",
-      "body": "自定义源脚本现在运行在沙箱中，超时与并发均有上限，卡死的源不会再阻塞整个取流。\n同时按 lx-music-desktop 契约开放了歌词 / 封面 / 搜索三个扩展动作。"
     }
   ],
-  "contentRevision": 8,
+  "contentRevision": 9,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
