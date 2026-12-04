@@ -6,98 +6,98 @@
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
       "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到、歌曲无法播放的问题。",
+      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
       "fallback": "2.5.0"
     }
   },
@@ -112,8 +112,8 @@
       "id": "2026-12-05-273-urgent",
       "date": "2026-12-05",
       "kind": "warning",
-      "title": "紧急通知：2.7.3 修复与 WaterMedia / videomod 同装时的 FFmpeg 播放失败",
-      "body": "紧急更新：2.7.3 已发布。\n【问题】装了 WaterMedia、videomod 等携带 bytedeco 的模组时，FFmpeg 运行时可能被对方的 avutil 抢占，或 JavaCPP 在私有加载器里找不到原生库，播放时报 Missing embedded FFmpeg native manifest / no jniavutil in java.library.path，导致歌曲无法播放。\n【修复】运行时对 org.bytedeco.* 与 bridge 包严格 child-first，并把 Windows 原生库始终解出到独立目录后加载，同时隔离 Maven 元数据；不再回退到 java.library.path。\n请尽快升级到 2.7.3 或更新版本。本版本覆盖 7 个 Minecraft 版本、14 个构建。",
+      "title": "紧急通知：2.7.3 已发布，修复部分整合包放歌失败",
+      "body": "紧急更新：2.7.3 已发布。\n【问题】装了 WaterMedia 等视频模组的整合包，可能出现放歌失败、没声音。\n【修复】2.7.3 已修复，播放恢复正常。\n【其他】同时带来全屏歌词点按跳转与未唱行失焦、封面律动、3D 歌词随机距离与出现位置，以及运镜黑边、顶栏菜单、封面取色、QQ 无损播放等修复。\n请尽快升级到 2.7.3。本版本覆盖 7 个 Minecraft 版本、14 个构建。",
       "link": "https://melodifymc.cc.cd/changelog.html",
       "linkText": "看更新日志"
     },
@@ -371,7 +371,7 @@
       "body": "一起听房间现在支持无缝切歌：由点歌人电脑负责分析（无模型则借用房内其他机器），服务端统一广播执行计划。拿不到计划时宁可硬切，不假装无缝。\n注意：房间内跨平台自动换源被关闭——谁点的歌用谁的账号播。"
     }
   ],
-  "contentRevision": 11,
+  "contentRevision": 12,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
