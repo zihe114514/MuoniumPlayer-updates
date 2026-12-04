@@ -3,101 +3,101 @@
   "_comment": "MuoniumPlayer 清单：更新 + 公告二合一。客户端每 30 分钟最多拉一次；latest 高于本地版本时在主菜单弹一次更新提示，announcements 里有未读条目时在主菜单弹一次公告窗（关掉即整批记为已读）。",
   "channels": {
     "1.20.1-fabric": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
-      "latest": "2.7.2",
+      "latest": "2.7.3",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.7.2：全屏歌词支持点按跳转与未唱行失焦、封面律动；3D 歌词加入随机距离与出现位置；修复运镜黑边、顶栏菜单点击、封面取色、QQ 无损播放与 WaterMedia 同装启动失败。",
+      "notes": "2.7.3：修复与 WaterMedia / videomod 同装时 FFmpeg 原生库被抢占或找不到（Missing embedded FFmpeg native manifest / no jniavutil）的问题。",
       "fallback": "2.5.0"
     }
   },
@@ -108,6 +108,15 @@
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
   "announcements": [
+    {
+      "id": "2026-12-05-273-hotfix",
+      "date": "2026-12-05",
+      "kind": "fix",
+      "title": "2.7.3：修复与 WaterMedia / videomod 同装时的 FFmpeg 播放失败",
+      "body": "2.7.3 已发布。\n【修复】装了 WaterMedia、videomod 等携带 bytedeco 的模组时，FFmpeg 运行时可能被对方的 avutil 抢占，或 JavaCPP 在私有加载器里找不到原生库，播放时报 Missing embedded FFmpeg native manifest / no jniavutil。现在运行时对 org.bytedeco.* 与 bridge 包严格 child-first，并把 Windows 原生库始终解出到独立目录后加载。\n本版本覆盖 7 个 Minecraft 版本、14 个 Fabric / Forge / NeoForge 构建。",
+      "link": "https://melodifymc.cc.cd/changelog.html",
+      "linkText": "看更新日志"
+    },
     {
       "id": "2026-12-03-272-release",
       "date": "2026-12-03",
@@ -360,16 +369,9 @@
       "kind": "feature",
       "title": "1.6.0：一起听房间里也能无缝交接",
       "body": "一起听房间现在支持无缝切歌：由点歌人电脑负责分析（无模型则借用房内其他机器），服务端统一广播执行计划。拿不到计划时宁可硬切，不假装无缝。\n注意：房间内跨平台自动换源被关闭——谁点的歌用谁的账号播。"
-    },
-    {
-      "id": "2026-09-20-kugou-concept-profile",
-      "date": "2026-09-20",
-      "kind": "info",
-      "title": "酷狗「概念版」是一条真正的身份，不是一句注释",
-      "body": "新增账号对话框可选「酷狗音乐 / 酷狗概念版」，切换后自动重取凭证。概念版有独立的 appid 与签名，老凭证仍按标准版处理。\n音质菜单按探测结果显示，不会用低档冒充高档。另有 /v6 取流兜底（默认关闭，账号页可开启）。"
     }
   ],
-  "contentRevision": 9,
+  "contentRevision": 10,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
