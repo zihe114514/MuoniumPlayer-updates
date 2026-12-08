@@ -3,101 +3,101 @@
   "_comment": "MuoniumPlayer 清单：更新 + 公告二合一。客户端每 30 分钟最多拉一次；latest 高于本地版本时在主菜单弹一次更新提示，announcements 里有未读条目时在主菜单弹一次公告窗（关掉即整批记为已读）。",
   "channels": {
     "1.20.1-fabric": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
-      "latest": "2.7.3",
+      "latest": "2.7.4",
       "critical": false,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "紧急更新 2.7.3：修复部分整合包放歌失败/没声音的问题；同时带来全屏歌词点按跳转、3D 歌词随机距离等更新。",
+      "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     }
   },
@@ -108,6 +108,15 @@
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
   "announcements": [
+    {
+      "id": "2026-12-08-274-release",
+      "date": "2026-12-08",
+      "kind": "feature",
+      "title": "2.7.4：安装包更小、安卓开箱即用，修复一起听误切歌",
+      "body": "2.7.4 已发布。\n【安装包更小】图标字体合并、正文改用系统自带字体，单个包减少约 4.3 MB。\n【安卓】音频组件随模组一起打包，不用再单独下载。\n【修复】一起听房间和底栏进度条不再因残留按压误跳到别的位置。\n【首次引导】不再出现环境选曲卡，需要时可在音效工作台「选曲」页手动开启；1.20.1 / 1.21.1 / 1.21.10 / 1.21.11 开光影时也会提示一次。\n本版本覆盖 7 个 Minecraft 版本、14 个 Fabric / Forge / NeoForge 构建。",
+      "link": "https://melodifymc.cc.cd/changelog.html",
+      "linkText": "看更新日志"
+    },
     {
       "id": "2026-12-05-273-urgent",
       "date": "2026-12-05",
@@ -362,16 +371,9 @@
       "body": "两类失败独立修复：\n- 播放失败：http 直链被 301 升级到 https 时不再误判，GET/HEAD 自动跟跳（上限 8 跳）。\n- 加载即崩：补了现代 JS 垫片，支持脚本中的 Promise.any。\n注意：用到 BigInt 字面量的脚本仍不支持（引擎限制）。失败日志现在会标出具体请求和脚本行号，不再只有一个「Fail」。",
       "link": "https://melodifymc.cc.cd/docs.html#custom-source",
       "linkText": "自定义音源怎么装"
-    },
-    {
-      "id": "2026-09-21-160-room-automix",
-      "date": "2026-09-21",
-      "kind": "feature",
-      "title": "1.6.0：一起听房间里也能无缝交接",
-      "body": "一起听房间现在支持无缝切歌：由点歌人电脑负责分析（无模型则借用房内其他机器），服务端统一广播执行计划。拿不到计划时宁可硬切，不假装无缝。\n注意：房间内跨平台自动换源被关闭——谁点的歌用谁的账号播。"
     }
   ],
-  "contentRevision": 12,
+  "contentRevision": 13,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
