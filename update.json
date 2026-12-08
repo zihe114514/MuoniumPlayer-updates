@@ -4,98 +4,98 @@
   "channels": {
     "1.20.1-fabric": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
       "latest": "2.7.4",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
@@ -373,7 +373,7 @@
       "linkText": "自定义音源怎么装"
     }
   ],
-  "contentRevision": 13,
+  "contentRevision": 14,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
