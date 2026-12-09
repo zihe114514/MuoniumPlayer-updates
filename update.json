@@ -4,98 +4,98 @@
   "channels": {
     "1.20.1-fabric": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
       "latest": "2.7.4",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/download",
       "notes": "2.7.4：界面文字改用系统字体，单包减约 4.3 MB；安卓音频组件随包内置；修复一起听房间进度条误触发；首次引导更简单。",
       "fallback": "2.5.0"
@@ -108,6 +108,15 @@
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
   "announcements": [
+    {
+      "id": "2026-12-09-274-critical-cancelled",
+      "date": "2026-12-09",
+      "kind": "info",
+      "title": "2.7.4 取消强制更新：原定今日起推送的强制更新已撤回",
+      "body": "原定 12 月 9 日起对 2.7.x 以下版本推送强制更新，现决定取消。\n现在 2.7.3 及更早版本都不会被强制更新，可以按自己的节奏升级。\n仍然建议升级到 2.7.4：安装包更小、安卓开箱即用，并修复了一起听房间误切歌等问题。\n感谢理解与支持。",
+      "link": "https://melodifymc.cc.cd/changelog.html",
+      "linkText": "查看 2.7.4 更新"
+    },
     {
       "id": "2026-12-08-274-release",
       "date": "2026-12-08",
@@ -362,18 +371,9 @@
       "body": "汽水扫码改用外部取码工具出码。0.3.1 修复了两个问题：每次取码重复下载 88MB；风控弹窗等待时工具被误判退出而被关闭。现在工具常驻复用，空闲 5 分钟自动退出。\n请使用 0.3.1 及以上版本（0.3.0 可用但慢）。工具缺失时页面只提示放置路径，Cookie 导入不受影响。",
       "link": "https://melodifymc.cc.cd/docs.html#qishui-login",
       "linkText": "汽水登录怎么配"
-    },
-    {
-      "id": "2026-09-23-lx-two-failures",
-      "date": "2026-09-23",
-      "kind": "fix",
-      "title": "lx 自定义源：两类失败，两个独立根因",
-      "body": "两类失败独立修复：\n- 播放失败：http 直链被 301 升级到 https 时不再误判，GET/HEAD 自动跟跳（上限 8 跳）。\n- 加载即崩：补了现代 JS 垫片，支持脚本中的 Promise.any。\n注意：用到 BigInt 字面量的脚本仍不支持（引擎限制）。失败日志现在会标出具体请求和脚本行号，不再只有一个「Fail」。",
-      "link": "https://melodifymc.cc.cd/docs.html#custom-source",
-      "linkText": "自定义音源怎么装"
     }
   ],
-  "contentRevision": 14,
+  "contentRevision": 15,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
