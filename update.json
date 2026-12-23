@@ -5,117 +5,117 @@
     "1.20.1-fabric": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.4-fabric": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.4-neoforge": {
       "latest": "3.0.0",
       "critical": true,
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.7.10-forge-lwjgl3ify": {
-      "page": "https://melodifymc.cc.cd/download",
+      "page": "https://melodifymc.cc.cd/quark",
       "latest": "3.0.0",
       "critical": true,
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。"
@@ -420,7 +420,7 @@
       "linkText": "YouTube 登录与限制"
     }
   ],
-  "contentRevision": 19,
+  "contentRevision": 20,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
