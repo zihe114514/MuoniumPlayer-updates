@@ -11,9 +11,9 @@
     },
     "1.20.1-forge": {
       "latest": "3.0.0",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "该渠道暂缓更新：3.0.0 的内嵌 IRC 依赖声明有误，可能导致启动失败。请暂时保留原版，等待修复包。",
+      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
@@ -25,9 +25,9 @@
     },
     "1.21.1-neoforge": {
       "latest": "3.0.0",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "该渠道暂缓更新：3.0.0 的内嵌 IRC 依赖声明有误，可能导致启动失败。请暂时保留原版，等待修复包。",
+      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
@@ -39,9 +39,9 @@
     },
     "1.21.10-neoforge": {
       "latest": "3.0.0",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "该渠道暂缓更新：3.0.0 的内嵌 IRC 依赖声明有误，可能导致启动失败。请暂时保留原版，等待修复包。",
+      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
@@ -53,9 +53,9 @@
     },
     "1.21.11-neoforge": {
       "latest": "3.0.0",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "该渠道暂缓更新：3.0.0 的内嵌 IRC 依赖声明有误，可能导致启动失败。请暂时保留原版，等待修复包。",
+      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
@@ -67,9 +67,9 @@
     },
     "26.1.2-neoforge": {
       "latest": "3.0.0",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "该渠道暂缓更新：3.0.0 的内嵌 IRC 依赖声明有误，可能导致启动失败。请暂时保留原版，等待修复包。",
+      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
@@ -81,9 +81,9 @@
     },
     "26.2-neoforge": {
       "latest": "3.0.0",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "该渠道暂缓更新：3.0.0 的内嵌 IRC 依赖声明有误，可能导致启动失败。请暂时保留原版，等待修复包。",
+      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
@@ -95,9 +95,9 @@
     },
     "26.3-neoforge": {
       "latest": "3.0.0",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "该渠道暂缓更新：3.0.0 的内嵌 IRC 依赖声明有误，可能导致启动失败。请暂时保留原版，等待修复包。",
+      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "26.4-fabric": {
@@ -109,9 +109,9 @@
     },
     "26.4-neoforge": {
       "latest": "3.0.0",
-      "critical": false,
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "该渠道暂缓更新：3.0.0 的内嵌 IRC 依赖声明有误，可能导致启动失败。请暂时保留原版，等待修复包。",
+      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "1.7.10-forge-lwjgl3ify": {
@@ -128,6 +128,15 @@
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
   "announcements": [
+    {
+      "id": "2026-12-23-300-forge-hotfix",
+      "date": "2026-12-23",
+      "kind": "fix",
+      "title": "请重新下载 3.0.0：Forge 和 NeoForge 启动崩溃已修复",
+      "body": "如果你在本次修复前下载了 1.20.1 Forge 或任一 NeoForge 版的 MuoniumPlayer 3.0.0，请重新下载。Fabric 和 1.7.10（lwjgl3ify）用户无需重下。\n\n修复包仍叫 3.0.0，文件名也没变。请退出游戏，从夸克网盘重新下载对应版本，用新 JAR 替换 mods 文件夹里的旧包，只保留一份。\n\n已换好修复包的玩家无需再次下载。",
+      "link": "https://melodifymc.cc.cd/quark",
+      "linkText": "前往夸克网盘重新下载"
+    },
     {
       "id": "2026-12-23-300-critical",
       "date": "2026-12-23",
@@ -420,7 +429,7 @@
       "linkText": "YouTube 登录与限制"
     }
   ],
-  "contentRevision": 21,
+  "contentRevision": 22,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
