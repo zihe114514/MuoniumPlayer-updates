@@ -3,116 +3,122 @@
   "_comment": "MuoniumPlayer 清单：更新 + 公告二合一。客户端每 30 分钟最多拉一次；latest 高于本地版本时在主菜单弹一次更新提示，announcements 里有未读条目时在主菜单弹一次公告窗（关掉即整批记为已读）。",
   "channels": {
     "1.20.1-fabric": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.4-fabric": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。26.4 为本次新增支持，部分渲染路径仍在继续验证中；Fabric 端需 Fabric Loader 0.20.0+，NeoForge 端为 beta 依赖。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.4-neoforge": {
-      "latest": "2.8.1",
-      "critical": false,
+      "latest": "3.0.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/download",
-      "notes": "2.8.1 正式版：全新 SPlayer 界面、Direct3D 12 / Vulkan 渲染、随身分轨与四箱 / 六箱演唱会舞台、中继好友房间；长歌单、切歌、封面和 3D 歌词更快，修复播放记忆错位、快速切歌打断与 ViPER 听感等问题。覆盖 8 个 Minecraft 版本、16 个构建。26.4 为本次新增支持，部分渲染路径仍在继续验证中；Fabric 端需 Fabric Loader 0.20.0+，NeoForge 端为 beta 依赖。",
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
+    },
+    "1.7.10-forge-lwjgl3ify": {
+      "page": "https://melodifymc.cc.cd/download",
+      "latest": "3.0.0",
+      "critical": true,
+      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。"
     }
   },
   "fallback": {
@@ -122,6 +128,15 @@
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
   "announcements": [
+    {
+      "id": "2026-12-23-300-critical",
+      "date": "2026-12-23",
+      "kind": "feature",
+      "title": "3.0.0 强制更新：新增 IRC 聊天、GTNH 支持与快捷键引导",
+      "body": "本次为强制更新。可暂缓 3 次，次数用完后需更新才能继续。请先退出游戏，在 mods 文件夹中用对应版本的新 JAR 替换旧包。\n\n【新增】新增 Minecraft 1.7.10（GTNH）专用版，需要 lwjgl3ify 和 Java 17–25。支持世界音响、3D 歌词和 Angelica 光影。新增 IRC 聊天。房主与好友登录 IRC 后，使用 6 位邀请码加入好友房间。旧邀请串不再适用。\n\n【引导】首次进入世界时显示快捷键提示，按下后收起。默认右 Shift 打开播放器，右 Alt 打开 IRC 聊天。与这两个快捷键冲突的其他模组绑定会自动解除，可到游戏控制设置中重新分配。\n\n【存储】同一系统用户下的整合包默认共享播放器设置。导入旧设置会覆盖同名共享设置。账号统一加密保存，移除账号隔离开关。支持迁移用户数据和媒体缓存，AUTOMIX 与六轨分离共用模型。\n\n【优化】优化播放器响应、灵动岛动画、3D 歌词和播放列表拖动。26.3 和 26.4 的输入法候选窗可跟随光标。\n\n【修复】修复 1.21.1 引导黑屏、HUD 重绘引发的闪烁、灵动岛切歌卡片不收起及房间投票提示异常。",
+      "link": "https://melodifymc.cc.cd/changelog.html",
+      "linkText": "查看完整更新日志"
+    },
     {
       "id": "2026-12-19-281-release",
       "date": "2026-12-19",
@@ -405,7 +420,7 @@
       "linkText": "YouTube 登录与限制"
     }
   ],
-  "contentRevision": 18,
+  "contentRevision": 19,
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
