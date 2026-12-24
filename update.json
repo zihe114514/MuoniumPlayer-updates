@@ -129,6 +129,15 @@
   },
   "announcements": [
     {
+      "id": "2026-12-24-frame-diff",
+      "date": "2026-12-24",
+      "kind": "info",
+      "title": "性能实测页上线：MuoniumPlayer vs Dango 帧差对比",
+      "body": "我们把 MuoniumPlayer 和 Dango 放在同一台机器、同一个存档里实测了一遍：Minecraft 26.3 Fabric，i7-10750H + GTX 1650，GL / Vulkan × 仅 HUD / 全功能四个场景，11 份 CapFrameX 捕获、118,530 帧。\n\nVulkan 全功能场景下，MuoniumPlayer 稳定后平均 504.4 FPS，Dango 为 124.0 FPS，平均帧约为 4.07 倍；1% Low、0.1% Low 和 P99 帧时间也一并公开。原版 540.6 FPS 作为参考。\n\n四个场景的逐项对线、全矩阵表格、帧时间曲线和原始数据都在实测页里，欢迎复测。",
+      "link": "https://zihe114514.github.io/frame-diff/",
+      "linkText": "看帧差实测"
+    },
+    {
       "id": "2026-12-23-300-forge-hotfix",
       "date": "2026-12-23",
       "kind": "fix",
