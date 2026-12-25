@@ -4,112 +4,112 @@
   "channels": {
     "1.20.1-fabric": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
     },
     "26.4-fabric": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
       "fallback": "2.5.0"
     },
     "26.4-neoforge": {
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
       "fallback": "2.5.0"
@@ -117,7 +117,7 @@
     "1.7.10-forge-lwjgl3ify": {
       "page": "https://melodifymc.cc.cd/quark",
       "latest": "3.0.0",
-      "critical": true,
+      "critical": false,
       "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。"
     }
   },
@@ -128,6 +128,15 @@
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
   "announcements": [
+    {
+      "id": "2026-12-25-300-critical-cancelled",
+      "date": "2026-12-25",
+      "kind": "info",
+      "title": "3.0.0 取消强制更新",
+      "body": "3.0.0 的强制更新已取消。还没更新的玩家可以继续使用当前版本，不再受暂缓次数限制；想体验 IRC 聊天、GTNH 支持和快捷键引导的，可以随时手动更新到 3.0.0。\n\n提醒一句：如果你在 12 月 23 日修复前下载了 1.20.1 Forge 或任一 NeoForge 版的 3.0.0，仍建议重新下载修复包替换旧 JAR，Fabric 和 1.7.10（lwjgl3ify）用户无需重下。",
+      "link": "https://melodifymc.cc.cd/quark",
+      "linkText": "前往下载 3.0.0"
+    },
     {
       "id": "2026-12-24-frame-diff",
       "date": "2026-12-24",
