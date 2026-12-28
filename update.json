@@ -123,7 +123,7 @@
   },
   "fallback": {
     "latest": "2.4.0",
-    "critical": true,
+    "critical": false,
     "page": "https://melodifymc.cc.cd/download",
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
