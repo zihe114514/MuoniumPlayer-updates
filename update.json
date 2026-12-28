@@ -3,127 +3,127 @@
   "_comment": "MuoniumPlayer 清单：更新 + 公告二合一。客户端每 30 分钟最多拉一次；latest 高于本地版本时在主菜单弹一次更新提示，announcements 里有未读条目时在主菜单弹一次公告窗（关掉即整批记为已读）。",
   "channels": {
     "1.20.1-fabric": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "26.4-fabric": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "26.4-neoforge": {
-      "latest": "3.0.0",
-      "critical": false,
+      "latest": "3.1.0",
+      "critical": true,
       "page": "https://melodifymc.cc.cd/quark",
-      "notes": "3.0.0 启动崩溃已修复。此前下载过 3.0.0 的玩家也请重新下载，退出游戏后替换 mods 里的旧 JAR。",
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。",
       "fallback": "2.5.0"
     },
     "1.7.10-forge-lwjgl3ify": {
       "page": "https://melodifymc.cc.cd/quark",
-      "latest": "3.0.0",
-      "critical": false,
-      "notes": "3.0.0 强制更新：新增 GTNH 专用版、IRC 聊天和快捷键引导，好友房间改用 6 位邀请码。请选择与 Minecraft 版本和加载器匹配的文件，替换旧版 JAR。"
+      "latest": "3.1.0",
+      "critical": true,
+      "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。"
     }
   },
   "fallback": {
     "latest": "2.4.0",
-    "critical": false,
+    "critical": true,
     "page": "https://melodifymc.cc.cd/download",
     "notes": "2.4.0：真 3D 空间音效（HRTF + 世界声源，耳机听出方位与距离）、场景声学精细化（采样 48kHz、听感三修）、「通透模式」果冻特效、窗口失焦自动压低音乐、3D 歌词 HDR bloom，及一批修复"
   },
