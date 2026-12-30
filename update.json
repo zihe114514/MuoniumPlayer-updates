@@ -395,21 +395,30 @@
       "linkText": "看更新日志"
     }
   ],
-  "contentRevision": 23,
+  "contentRevision": 24,
+  "loaderPromotion": {
+    "enabled": true,
+    "id": "muonium-loader-launch",
+    "title": "赞助权益 · 动态加载播放器",
+    "body": "游戏启动后即可加载，省去手动替换 JAR 的步骤。",
+    "linkText": "查看权益",
+    "link": "https://melodifymc.cc.cd/sponsor.html#loader",
+    "image": ""
+  },
   "sponsorships": [
     {
       "id": "muoniumplayer-voluntary-support",
       "date": "2026-11-19",
       "title": "自愿支持 MuoniumPlayer",
       "badge": "公益项目",
-      "body": "MuoniumPlayer 是免费的纯公益客户端 MOD。赞助完全自愿，不解锁功能或特权。微信赞赏码收款方为心事抱抱；也可以通过爱发电支持项目开发与维护。",
+      "body": "常规安装与播放功能免费。赞助可体验动态加载，具体权益和期限请查看对应方案。微信赞赏码收款方为心事抱抱；也可以通过爱发电支持项目开发与维护。",
       "image": "https://cdn.jsdelivr.net/gh/zihe114514/MuoniumPlayer-updates@main/images/wechat-sponsor-20261119.png",
       "imageAlt": "心事抱抱的微信赞赏码，请使用微信扫码",
       "imageFit": "contain",
       "actions": [
         {
-          "text": "前往爱发电",
-          "url": "https://afdian.com/a/xinshibaobao"
+          "text": "动态加载与赞助",
+          "url": "https://melodifymc.cc.cd/sponsor.html#loader"
         },
         {
           "text": "微信赞助说明",
