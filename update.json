@@ -4,112 +4,112 @@
   "channels": {
     "1.20.1-fabric": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "1.20.1-forge": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "1.21.1-fabric": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "1.21.1-neoforge": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "1.21.10-fabric": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "1.21.10-neoforge": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "1.21.11-fabric": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "1.21.11-neoforge": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "26.1.2-fabric": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "26.1.2-neoforge": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "26.2-fabric": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "26.2-neoforge": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "26.3-fabric": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "26.3-neoforge": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "26.4-fabric": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
     },
     "26.4-neoforge": {
       "latest": "3.2.3",
-      "critical": true,
+      "critical": false,
       "page": "https://melodifymc.cc.cd/quark",
       "notes": "3.2.3 强制更新。新增独立渲染和国内组件下载加速，重做播放器与一起听。现代版支持动态加载。退出游戏后替换旧 JAR，IRC 已内置。",
       "fallback": "2.5.0"
@@ -117,7 +117,7 @@
     "1.7.10-forge-lwjgl3ify": {
       "page": "https://melodifymc.cc.cd/quark",
       "latest": "3.1.0",
-      "critical": true,
+      "critical": false,
       "notes": "3.1.0：3D 歌词性能大幅优化、本地资料库全面升级、账号中心重设计。IRC 服务器已迁移，使用 IRC 或好友房间请和好友一起更新到 3.1.0。请选择与 Minecraft 版本和加载器匹配的文件，退出游戏后替换旧版 JAR，mods 文件夹只保留一份 MuoniumPlayer。"
     }
   },
