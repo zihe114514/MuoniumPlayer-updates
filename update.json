@@ -147,9 +147,9 @@
       "date": "2027-01-02",
       "kind": "feature",
       "title": "MuoniumPlayer 3.2.8 已发布 · 可选更新",
-      "body": "3.2.8 已上传夸克网盘，所有玩家均可免费下载。本次为可选更新，无需强制升级到 3.2.8。\n\n手动更新：退出游戏，在网盘选择与你的 Minecraft 版本和加载器匹配的 JAR，替换 mods 中的旧播放器。只保留一份播放器主包，无需安装 VIP 下载器。\n\n赞助玩家可使用 VIP 下载器自动更新。已经使用自动更新的玩家，请同时保留下载器和播放器两个 JAR。\n\n本次覆盖 9 个 Minecraft 版本、18 个加载器组合，不含 1.7.10。",
-      "link": "https://melodifymc.cc.cd/quark",
-      "linkText": "前往夸克网盘下载"
+      "body": "MuoniumPlayer 3.2.8 已发布，所有玩家都可以从官网前往夸克网盘免费下载。本次为可选更新，无需强制升级。\n\n不想每次手动找包、替换旧版？赞助玩家可使用 VIP 自动更新器。把匹配的下载器放进 mods，启动游戏时它会检查更新、下载并校验新包，备份旧版后自动替换播放器。安装后重新启动游戏，保留下载器和播放器两个 JAR。\n\n手动更新请先退出游戏，只替换旧播放器 JAR，无需安装下载器。\n\n点击下方按钮前往官网，查看下载入口、支持版本和自动更新器使用步骤。",
+      "link": "https://melodifymc.cc.cd/changelog#v3.2.8",
+      "linkText": "前往官网 · 下载与自动更新"
     },
     {
       "id": "2027-01-01-326-release",
@@ -409,7 +409,7 @@
       "linkText": "看更新日志"
     }
   ],
-  "contentRevision": 28,
+  "contentRevision": 29,
   "loaderPromotion": {
     "enabled": true,
     "id": "muonium-loader-launch",
